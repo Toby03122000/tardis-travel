@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block title %}
+Create User
+{% endblock %}
+{% block content %}
+<div>
+    <h1>Confirm requested bookings</h1>
+    <h2>Make your time travellers happy! Confirm some of their booking requests.</h2>
+    <hr>
+    <form method="POST" action="/bookings/status">
+        <table>
+            <thead>
+                <tr>
+                    <th>Place in Time</th>
+                    <th>Booking Date</th>
+                    <th>Booking ID</th>
+                    <th>Place Owner</th>
+                    <th>Check to Confirm Booking</th>
+                    <th>Check to Cancel Booking</th>
+                </tr>
+            </thead>
+            <tbody>
+        {% for booking in unconfirmed_bookings %}
+                <tr>
+                    <td><p class="place">{{booking.era}}</p></td>
+                    <td><p class="date">{{booking.booking_date.day}}/{{booking.booking_date.month}}/{{booking.booking_date.year}}</p></td>
+                    <td><p class='booking_id'>{{booking.booking_id}}</p></td>
+                    <td><p class="owner">{{booking.username}}</p></td>
+                    <td><input class="confirm_checkbox" name="booking_ids" type='checkbox' value="{{booking.booking_id, booking.era, booking.booking_date}}"> </td>
+                    <td><input class="cancel_checkbox" name="cancel_ids" type='checkbox' value="{{booking.booking_id}}"> </td>
+                </tr>
+        {% endfor %}
+            </tbody>
+        </table>
+        <button type="submit" class="button primary-btn">Save Changes</button>
+    </form>
+    <hr>
+</div>
+{% endblock %}

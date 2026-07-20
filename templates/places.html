@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block title %}
+Places
+{% endblock %}
+{% block content %}
+<h1>List Your Place In Time</h1>
+<h2>Create your listing so you can get some time travellers booked in!</h2>
+<hr>
+<form method="POST" action="/places">
+    <label for="era">Era</label>
+    <input type="text" name="era" placeholder="2045">
+    <label for="place_description">Place Description</label>
+    <input type="text" name="place_description" placeholder="Ancient Rome">
+    <label for="price">Price</label>
+    <input type="text" name="price" placeholder="200">
+    <label for="available_from">Available From</label>
+    <input type="date" name="available_from">
+    <label for="available_to">Available To</label>
+    <input type="date" name="available_to">
+    <input type="submit" value="Create Place" class="button primary-btn">
+</form>
+<hr>
+<h2>Available Places</h2>
+
+<div class="place-grid">
+    {% for place in places %}
+        <div class="place-card">
+            <h3>{{ place.place_description }}</h3>
+            <p><strong>Era:</strong></Era:> {{ place.era }}</p>
+            <p><strong>Price:</strong></Era:> {{ place.price }}</p>
+            <p><strong>Available From:</strong></Era:> {{ place.available_from }}</p>
+            <p><strong>Available To:</strong></Era:> {{ place.available_to }}</p>
+        </div>
+    {% endfor %} 
+</div>    
+<hr>
+
+{% endblock %}

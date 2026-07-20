@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}
+Create User
+{% endblock %}
+{% block content %}
+<div>
+    <h1>Sign Up</h1>
+    <h2>Create a user profile to list or book a place in time!</h2>
+    <hr>
+    <form method="POST" action="/users">
+        <label for="username">Enter Username</label>
+        <input type="text" name="username" placeholder="Username" required>
+        <button type="submit" class="button primary-btn">Submit</button>
+    </form>
+    <hr>
+</div>
+{% endblock %}

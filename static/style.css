@@ -1,0 +1,240 @@
+body {
+    background-color: #F8F9F5;
+    color: #3D3D3D;
+    font-size: 18px;
+    margin:0;
+    font-family: "DM Sans", sans-serif;
+}
+
+.logo {
+    max-width: 80px;
+}
+
+h1, h2, h3, h4 {
+    color: #214B23;
+    font-family: "Playfair", serif;
+}
+
+.main {
+    text-align: center;
+    padding-top: 120px;
+    margin: 30px 30px;
+}
+
+
+hr {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #214B23, transparent);
+    opacity: 0.5;
+    margin: 50px 0;
+}
+
+/* ================= button styles ================== */
+
+.button {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(33, 75, 35, 0.25);;
+    padding: 10px 20px;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.button:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 4px 14px rgba(33, 75, 35, 0.35);
+}
+
+.primary-btn{
+    color: #F8F9F5;
+    background-color: #214B23;
+}
+
+.primary-btn:hover{
+    background-color: #2E6B31;
+}
+
+.secondary-btn{
+    color: #F8F9F5;
+    background-color: #2E6B31;
+}
+
+.secondary-btn:hover{
+    background-color: #214B23;
+}
+
+.cta-btn{
+    background-color: #F0C14B;
+}
+
+.cta-btn:hover{
+    background-color: #E8734A;
+}
+
+.material-symbols-outlined{
+    color: #E8734A;
+    text-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+a:hover{
+    font-weight: bolder;
+    transform: translateY(-5px);
+    text-shadow: 0 4px 14px rgba(33, 75, 35, 0.35);
+}
+
+/* ================= header styles ================== */
+.header{
+    background-color:rgba(33, 75, 35, 0.3);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding:0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.header::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1), transparent);
+    pointer-events: none;
+}
+
+.header-title{
+    color: #214B23;
+    font-family: "Playfair", serif;
+    font-weight: bolder;
+    padding-left:0 !important;
+}
+
+.header-list {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header-list-item{
+    margin: 40px 0;
+    padding: 0 40px;
+}
+
+.header a {
+    text-decoration: none;
+    color: #3A8C6E;
+    text-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+/* ================= footer styles ================== */
+.footer {
+    background-color:rgba(33, 75, 35, 0.3);
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+} 
+
+.footer div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 10px 0 30px;
+}
+
+.footer-text {
+    margin: 10px;
+}
+
+.footer a {
+    align-items: center;
+    text-decoration: none;
+    color: #3A8C6E;
+    text-shadow: 0 4px 8px rgba(0,0,0,0.1);    
+    transition: transform 0.2s ease;
+}
+
+.footer .material-symbols-outlined {
+    vertical-align: middle;
+}
+
+/* ================= card styles ================== */
+
+.place-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.place-grid > *:only-child {
+    max-width: 400px;
+    padding: 20px 40px;
+    justify-self: center;
+}
+
+.place-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.place-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.place-card ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+/* ================= form styles ================== */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    padding: 10px 20px;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+label {
+    font-weight: bolder;
+}
+
+input::placeholder, input[type="date"] {
+    text-align: center;
+}
+
+form .button {
+    width: fit-content;
+    align-self: center;
+    margin-top: 10px;
+}
+
+form:has(table) {
+    max-width: 100%;
+    padding: 0;
+}
+
+table {
+    margin: 0 auto;
+    width: fit-content;
+    border-collapse: separate;
+    border-spacing: 30px 0;
+}

@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}New Booking{% endblock %}
+{% block content %}
+<h1>Request to Book</h1>
+<h2>Submit a request booking to time travel.</h2>
+<hr>
+<section id="place-details">
+    <div class="place-grid">
+        <div class="place-card">
+            <h3>{{ place.place_description }}</h3>
+            <p id="era"><strong>Era:</strong> {{ place.era }}</p>
+            <p id="price"><strong>Price per night:</strong> £{{ place.price }}</p>
+            <p id="owner"><strong>Host ID:</strong> {{ place.place_owner }}</p>
+            <p id="dates"><strong>Availability:</strong><br>{{ place.available_from }} to {{ place.available_to }}</p>
+        </div>
+    </div>
+</section>
+<hr>
+<section id="booking-details">
+    <h3>Submit your Request</h3>
+    <p>What date do you wish to book for your travel through time to {{ place.era }}?</p>
+    <form method="POST" action="/bookings/new">
+        <input type="hidden" name="place_in_time" value="{{ place.place_id }}" placeholder="Place in Time">
+        <!-- <input type="hidden" name="booker" value="{{ session['user_id'] }}"> -->
+        <label for="booker">Booker ID</label>
+        <input name="booker" placeholder="Booker ID">
+        <label for="booking_date">Booking date</label>
+        <input type="date" name="booking_date" id="booking_date" min="{{ place.available_from }}" max="{{ place.available_to }}" required>
+        <button type="submit" class="button primary-btn">Request to Book</button>
+    </form>
+</section>
+
+{% endblock %}

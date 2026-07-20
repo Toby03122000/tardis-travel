@@ -1,0 +1,3 @@
+TRUNCATE TABLE users RESTART IDENTITY CASCADE;
+INSERT INTO users (username)
+VALUES ('Test User')
