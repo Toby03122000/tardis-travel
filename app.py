@@ -34,7 +34,7 @@ def load_create_user_form():
 def submit_create_user_form():
     connection = get_flask_database_connection(app)
     UserRepository(connection).create(User(request.form['username']))
-    return redirect('/index')
+    return redirect('/')
 
 # ================= LIST NEW PLACES ROUTES ======================= #
 
