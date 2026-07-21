@@ -1,41 +1,137 @@
-# MakersBnB Python Project Seed
+# 🚀 TARDIS Travel
 
-This repo contains the seed codebase for the MakersBnB project in Python (using 
-Flask and Pytest).
+A full-stack accommodation booking platform inspired by Airbnb, allowing users to list and book properties across space and time.
 
-Someone in your team should "Use this template" to create a copy of the codebase on their GitHub account.
-Everyone in the team should then clone that copy of the repo to their local machine.
+Developed in five days as part of the Makers Academy Software Engineering Bootcamp by **Ian Blanshard**, **Clare Harding**, **Amy Holland** and myslef (**Toby Edwards Rean**) following Agile development practices.
 
-> NOTE: If you encounter a `ModuleNotFound` error, deactivate and then reactivate your virtual env. If that doesn't help, please reach out to your coach.
+---
 
-## Setup
+## 🛠️ Technologies
 
-```shell
-# Set up the virtual environment
-; python -m venv makersbnb-venv
+- Python
+- Flask
+- PostgreSQL
+- HTML
+- CSS
+- Pytest
+- Playwright
 
-# Activate the virtual environment
-; source makersbnb-venv/bin/activate 
+---
 
-# Install dependencies
-(makersbnb-venv); pip install -r requirements.txt
+## ✨ Features
 
-# Install the virtual browser we will use for testing
-(makersbnb-venv); playwright install
-# If you have problems with the above, contact your coach
+- User registration
+- Create and manage property listings
+- Browse available accommodation across space and time
+- Submit booking requests for listed properties
+- Approve or reject booking requests
+- Database-backed full-stack application
+- Comprehensive automated testing
 
-# Create a test and development database
-(makersbnb-venv); createdb YOUR_PROJECT_NAME
-(makersbnb-venv); createdb YOUR_PROJECT_NAME_TEST
+---
 
-# Open lib/database_connection.py and change the database names
-(makersbnb-venv); open lib/database_connection.py
+## 👨🏼‍💻 My Contributions
 
-# Run the tests (with extra logging)
-(makersbnb-venv); pytest -sv
+My primary responsibilities included:
 
-# Run the app
-(makersbnb-venv); python app.py
+- Designed and implemented the **Places** model and property listing functionality.
+- Developed the booking request approval and rejection workflow.
+- Integrated the frontend, backend and database to deliver end-to-end functionality.
+- Iterated on multiple backend solutions to implement booking approval without relying on JavaScript.
+- Maintained comprehensive automated test coverage throughout development.
 
-# Now visit http://localhost:5001/index in your browser
+---
+
+## 📚 What I Learned
+
+This project strengthened my experience with:
+
+- Agile software development within a collaborative team.
+- Building full-stack web applications using Flask and PostgreSQL.
+- Designing relational database models and application architecture.
+- Test-driven development (TDD) using Pytest.
+- Collaborating with Git and GitHub using feature branches, pull requests and code reviews.
+
+---
+
+## 📸 Screenshots
+
+<p align="center">
+    <img src="images/listings-page.png" width="100%" alt="Listings Page" />
+    <img src="images/bookings-page.png" width="48%" alt="Bookings Page" />
+    <img src="images/manage-bookings-page.png" width="48%" alt="Manage Bookings Page" />
+</p>
+
+---
+
+## ⚙️ Local Setup
+
+> **Note:** If you encounter a `ModuleNotFoundError`, deactivate and reactivate your virtual environment.
+
+### 1. Create and activate a virtual environment
+
+```bash
+python -m venv makersbnb-venv
+source makersbnb-venv/bin/activate
 ```
+
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+playwright install
+```
+
+### 3. Create the databases
+
+```bash
+createdb YOUR_PROJECT_NAME
+createdb YOUR_PROJECT_NAME_TEST
+```
+
+### 4. Configure the database connection
+
+Open:
+
+```text
+lib/database_connection.py
+```
+
+Update the development and test database names to match the databases you created.
+
+### 5. Seed the database
+
+```bash
+psql -h 127.0.0.1 YOUR_PROJECT_NAME < seeds/database_schema.sql
+```
+
+### 6. Run the test suite
+
+```bash
+pytest -sv
+```
+
+### 7. Start the application
+
+```bash
+python app.py
+```
+
+Visit:
+
+```text
+http://localhost:5001
+```
+
+---
+
+## 👥 Team
+
+This project was developed by:
+
+- Ian Blanshard
+- Clare Harding
+- Amy Holland
+- Toby Edwards Rean
+
+as part of the **Makers Academy Software Engineering Bootcamp**.
